@@ -1,0 +1,32 @@
+{
+  "name": "flow-openapi",
+  "version": "1.0.0",
+  "description": "Flow OpenAPI MCP server (local stdio, your own Flow API key)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flow-openapi": "flow-openapi-bridge.mjs"
+  },
+  "files": [
+    "flow-openapi-bridge.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "flow",
+    "flow.team",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chaeyn/flow-openapi.git"
+  },
+  "homepage": "https://github.com/chaeyn/flow-openapi#readme"
+}
